@@ -105,4 +105,4 @@ def predict_price(house: HouseInput):
         "predicted_price_inr": round(
             float(predicted_price_inr), 2
         )
-    }
+    }        
